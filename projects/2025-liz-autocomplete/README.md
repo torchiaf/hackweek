@@ -139,6 +139,11 @@ Rest API
   - Repo: https://github.com/torchiaf/rancher-ai-chat-api
   - Branch: main
 
+### Improvements & Next Steps
+
+- The Agent should keep track of the most used prompts per user and prioritize them in the suggestions / get the recent messages directly from the Redis cache and align the cache during the idle time.
+- Apply the autocomplete in Rancher UI other input fields, like the search bars or YAML editor.
+
 ## Collaborators
 
 - Francesco Torchia - [@torchiaf](https://github.com/torchiaf)
